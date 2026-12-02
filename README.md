@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#419](https://github.com/sant1ago-da-hanoi/pmpp-interactive/pull/419) in [sant1ago-da-hanoi/pmpp-interactive](https://github.com/sant1ago-da-hanoi/pmpp-interactive)
-2. 💪 Opened PR [#418](https://github.com/sant1ago-da-hanoi/pmpp-interactive/pull/418) in [sant1ago-da-hanoi/pmpp-interactive](https://github.com/sant1ago-da-hanoi/pmpp-interactive)
-3. ℹ️ Labeled issue [#6](https://github.com/sant1ago-da-hanoi/pmpp-interactive/issues/6) in [sant1ago-da-hanoi/pmpp-interactive](https://github.com/sant1ago-da-hanoi/pmpp-interactive)
-4. ℹ️ Labeled issue [#7](https://github.com/sant1ago-da-hanoi/pmpp-interactive/issues/7) in [sant1ago-da-hanoi/pmpp-interactive](https://github.com/sant1ago-da-hanoi/pmpp-interactive)
-5. ℹ️ Labeled issue [#36](https://github.com/sant1ago-da-hanoi/pmpp-interactive/issues/36) in [sant1ago-da-hanoi/pmpp-interactive](https://github.com/sant1ago-da-hanoi/pmpp-interactive)
+1. 🎉 Merged PR [#22](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/22) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+2. 🔒 Closed issue [#14](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/14) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+3. 🔒 Closed issue [#9](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/9) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+4. 🎉 Merged PR [#24](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/24) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+5. 🔒 Closed issue [#15](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/15) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
 <!--END_SECTION:activity-->
 
 ---
