@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#22](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/22) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
-2. 🔒 Closed issue [#14](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/14) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
-3. 🔒 Closed issue [#9](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/9) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
-4. 🎉 Merged PR [#24](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/24) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
-5. 🔒 Closed issue [#15](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/15) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+1. 🔒 Closed issue [#7](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/7) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+2. 🎉 Merged PR [#27](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/27) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+3. 🔒 Closed issue [#13](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/13) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+4. 🎉 Merged PR [#26](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/pull/26) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
+5. 🔒 Closed issue [#12](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation/issues/12) in [sant1ago-da-hanoi/oni-vietnamese-translation](https://github.com/sant1ago-da-hanoi/oni-vietnamese-translation)
 <!--END_SECTION:activity-->
 
 ---
