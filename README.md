@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1103](https://github.com/Paca-AI/paca/issues/1103) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-2. 🎉 Merged PR [#1094](https://github.com/Paca-AI/paca/pull/1094) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-3. 💪 Opened PR [#1094](https://github.com/Paca-AI/paca/pull/1094) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-4. 🎉 Merged PR [#1093](https://github.com/Paca-AI/paca/pull/1093) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-5. 💪 Opened PR [#1093](https://github.com/Paca-AI/paca/pull/1093) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+1. 🗣 Commented on [#1106](https://github.com/Paca-AI/paca/issues/1106#issuecomment-7903506568) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+2. 🎉 Merged PR [#1107](https://github.com/Paca-AI/paca/pull/1107) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+3. 💪 Opened PR [#1107](https://github.com/Paca-AI/paca/pull/1107) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+4. ❗ Opened issue [#1106](https://github.com/Paca-AI/paca/issues/1106) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+5. ❗ Opened issue [#1103](https://github.com/Paca-AI/paca/issues/1103) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
 <!--END_SECTION:activity-->
 
 ---
