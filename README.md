@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-2. ❗ Opened issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-3. 🗣 Commented on [#1160](https://github.com/Paca-AI/paca/pull/1160#issuecomment-8036000109) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-4. 🗣 Commented on [#1160](https://github.com/Paca-AI/paca/pull/1160#issuecomment-8024751393) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-5. 💪 Opened PR [#1160](https://github.com/Paca-AI/paca/pull/1160) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+1. 🎉 Merged PR [#1160](https://github.com/Paca-AI/paca/pull/1160) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+2. ℹ️ Labeled issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+3. ❗ Opened issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+4. 🗣 Commented on [#1160](https://github.com/Paca-AI/paca/pull/1160#issuecomment-8036000109) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+5. 🗣 Commented on [#1160](https://github.com/Paca-AI/paca/pull/1160#issuecomment-8024751393) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
 <!--END_SECTION:activity-->
 
 ---
