@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3010](https://github.com/kodustech/kodus-ai/pull/3010) in [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai)
-2. 🎉 Merged PR [#1160](https://github.com/Paca-AI/paca/pull/1160) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
-3. ℹ️ Labeled issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-4. ❗ Opened issue [#24251](https://github.com/can1357/oh-my-pi/issues/24251) in [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-5. 🗣 Commented on [#1160](https://github.com/Paca-AI/paca/pull/1160#issuecomment-8036000109) in [Paca-AI/paca](https://github.com/Paca-AI/paca)
+1. 🗣 Commented on [#5](https://github.com/suprim-corp/dynamo-base/issues/5#issuecomment-8198016909) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+2. 💪 Opened PR [#16](https://github.com/suprim-corp/dynamo-base/pull/16) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+3. 🗣 Commented on [#5](https://github.com/suprim-corp/dynamo-base/issues/5#issuecomment-8197611264) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+4. 🎉 Merged PR [#15](https://github.com/suprim-corp/dynamo-base/pull/15) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+5. 🔒 Closed issue [#7](https://github.com/suprim-corp/dynamo-base/issues/7) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
 <!--END_SECTION:activity-->
 
 ---
