@@ -99,11 +99,11 @@ I'm a software engineer from **Hanoi, Vietnam**. I build things that are fast, n
 #### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5](https://github.com/suprim-corp/dynamo-base/issues/5#issuecomment-8198016909) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
-2. 💪 Opened PR [#16](https://github.com/suprim-corp/dynamo-base/pull/16) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
-3. 🗣 Commented on [#5](https://github.com/suprim-corp/dynamo-base/issues/5#issuecomment-8197611264) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
-4. 🎉 Merged PR [#15](https://github.com/suprim-corp/dynamo-base/pull/15) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
-5. 🔒 Closed issue [#7](https://github.com/suprim-corp/dynamo-base/issues/7) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+1. 🗣 Commented on [#8](https://github.com/suprim-corp/dynamo-base/issues/8#issuecomment-8200658879) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+2. 🗣 Commented on [#8](https://github.com/suprim-corp/dynamo-base/issues/8#issuecomment-8200654712) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+3. 💪 Opened PR [#17](https://github.com/suprim-corp/dynamo-base/pull/17) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+4. 🗣 Commented on [#8](https://github.com/suprim-corp/dynamo-base/issues/8#issuecomment-8199302480) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
+5. 🎉 Merged PR [#16](https://github.com/suprim-corp/dynamo-base/pull/16) in [suprim-corp/dynamo-base](https://github.com/suprim-corp/dynamo-base)
 <!--END_SECTION:activity-->
 
 ---
